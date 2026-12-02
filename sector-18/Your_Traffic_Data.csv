@@ -407,3 +407,5 @@ Timestamp,Location,Latitude,Longitude,Origin_Reference,Flow_Functional_Road_Clas
 2026-12-02 20:41:27,Location 2,28.5847,77.2917,Origin Location Name,FRC4,29,40,0.725,648,470,178,0.932087,False,169,3.0,Jam | Jam | Jam,Moderate | Major | Moderate,Stationary traffic | Queuing traffic,714.0,4069.44,Udyog Marg | Dadri Road | Noida Toll Bridge Road,Noida Link Road | D N D Flyover | Yamuna Agricultural Area,None
 2026-12-02 22:48:19,Location 1,28.5672,77.3219,Origin Location Name,FRC3,38,38,1.0,882,882,0,1.0,False,278,2,Jam | Jam,Major | Minor,Slow traffic | Stationary traffic,237,1180.948,Ashok Marg | Gautam Buddha Expressway,Dadri Road | Noida Toll Bridge Road,None
 2026-12-02 22:48:19,Location 2,28.5847,77.2917,Origin Location Name,FRC4,35,40,0.875,537,470,67,0.997143,False,169,0,None,None,None,0,0.0,None,None,None
+2026-12-03 00:48:05,Location 1,28.5672,77.3219,Origin Location Name,FRC3,38,38,1.0,882,882,0,1,False,278,0,None,None,None,0,0,None,None,None
+2026-12-03 00:48:05,Location 2,28.5847,77.2917,Origin Location Name,FRC4,40,40,1.0,470,470,0,1,False,169,0,None,None,None,0,0,None,None,None
