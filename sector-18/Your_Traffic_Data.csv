@@ -687,3 +687,5 @@ Timestamp,Location,Latitude,Longitude,Origin_Reference,Flow_Functional_Road_Clas
 2026-12-10 11:36:49,Location 2,28.5847,77.2917,Origin Location Name,FRC4,36,39,0.923,522,482,40,1,False,169,1,Jam,Major,Stationary traffic,274,680.265,Dadri Road,D N D Flyover,None
 2026-12-10 13:54:22,Location 1,28.5672,77.3219,Origin Location Name,FRC3,37,37,1.0,906,906,0,1,False,278,1,Jam,Minor,Slow traffic,96,1065.29,Gautam Buddha Expressway,Noida Toll Bridge Road,None
 2026-12-10 13:54:22,Location 2,28.5847,77.2917,Origin Location Name,FRC4,40,40,1.0,470,470,0,1,False,169,0,None,None,None,0,0.0,None,None,None
+2026-12-10 15:57:33,Location 1,28.5672,77.3219,Origin Location Name,FRC3,37,37,1.0,906,906,0,1,False,278,3,Jam | Jam | Jam,Minor | Minor | Moderate,Queuing traffic | Slow traffic,470,2143.7171,Gautam Buddha Expressway | Maharaja Agrasen Marg | Sector 18,Noida Toll Bridge Road | Lieutenant Vijayant Thapar Marg | Lieutenant Vijayant Thapar Marg,None
+2026-12-10 15:57:33,Location 2,28.5847,77.2917,Origin Location Name,FRC4,36,39,0.923,522,482,40,1,False,169,1,Jam,Moderate,Queuing traffic,127,561.728,Dadri Road,D N D Flyover,None
