@@ -717,3 +717,5 @@ Timestamp,Location,Latitude,Longitude,Origin_Reference,Flow_Functional_Road_Clas
 2026-12-11 13:06:52,Location 2,28.5847,77.2917,Origin Location Name,FRC4,37,40,0.925,508,470,38,1,False,169,0,None,None,None,0,0.0,None,None,None
 2026-12-11 14:59:30,Location 1,28.5672,77.3219,Origin Location Name,FRC3,37,37,1.0,906,906,0,1,False,278,2,Jam | Jam,Minor | Minor,Slow traffic,170,1837.441,Noida Toll Bridge Road | Maharaja Agrasen Marg,Maharaja Agrasen Marg | Noida Toll Bridge Road,None
 2026-12-11 14:59:30,Location 2,28.5847,77.2917,Origin Location Name,FRC4,40,40,1.0,470,470,0,1,False,169,0,None,None,None,0,0.0,None,None,None
+2026-12-11 16:42:26,Location 1,28.5672,77.3219,Origin Location Name,FRC3,37,37,1.0,906,906,0,1,False,278,2,Jam | Jam,Major | Minor,Slow traffic | Stationary traffic,250,1331.559,Ashok Marg | Maharaja Agrasen Marg,Dadri Road | Noida Toll Bridge Road,None
+2026-12-11 16:42:26,Location 2,28.5847,77.2917,Origin Location Name,FRC4,40,40,1.0,470,470,0,1,False,169,1,Jam,Moderate,Queuing traffic,199,893.66,Dadri Road,D N D Flyover,None
