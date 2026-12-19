@@ -1103,3 +1103,5 @@ Timestamp,Location,Latitude,Longitude,Origin_Reference,Flow_Functional_Road_Clas
 2026-12-20 01:18:44,Location 2,28.5847,77.2917,Origin Location Name,FRC4,40,40,1.0,470,470,0,1,False,169,0,None,None,None,0,0.0,None,None,None
 2026-12-20 01:51:07,Location 1,28.5672,77.3219,Origin Location Name,FRC3,37,37,1.0,906,906,0,1,False,278,2,Jam | Road Closed,Major | Undefined/Closed,Stationary traffic | Closed,158,381.861,Lieutenant Vijayant Thapar Marg | Lieutenant Vijayant Thapar Marg,Film City Road | Film City Road,None
 2026-12-20 01:51:07,Location 2,28.5847,77.2917,Origin Location Name,FRC4,40,40,1.0,470,470,0,1,False,169,0,None,None,None,0,0.0,None,None,None
+2026-12-20 02:33:41,Location 1,28.5672,77.3219,Origin Location Name,FRC3,37,37,1.0,906,906,0,1,False,278,1,Road Closed,Undefined/Closed,Closed,0,153.882,Lieutenant Vijayant Thapar Marg,Film City Road,None
+2026-12-20 02:33:41,Location 2,28.5847,77.2917,Origin Location Name,FRC4,40,40,1.0,470,470,0,1,False,169,0,None,None,None,0,0.0,None,None,None
