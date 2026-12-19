@@ -1095,3 +1095,5 @@ Timestamp,Location,Latitude,Longitude,Origin_Reference,Flow_Functional_Road_Clas
 2026-12-19 22:38:40,Location 2,28.5847,77.2917,Origin Location Name,FRC4,40,40,1.0,470,470,0,1,False,169,0,None,None,None,0,0.0,None,None,None
 2026-12-19 23:14:31,Location 1,28.5672,77.3219,Origin Location Name,FRC3,37,37,1.0,906,906,0,1,False,278,1,Road Closed,Undefined/Closed,Closed,0,153.882,Lieutenant Vijayant Thapar Marg,Film City Road,None
 2026-12-19 23:14:31,Location 2,28.5847,77.2917,Origin Location Name,FRC4,40,40,1.0,470,470,0,1,False,169,1,Jam,Major,Stationary traffic,513,680.265,Dadri Road,D N D Flyover,None
+2026-12-19 23:55:19,Location 1,28.5672,77.3219,Origin Location Name,FRC3,37,37,1.0,906,906,0,1,False,278,2,Jam | Road Closed,Major | Undefined/Closed,Closed | Stationary traffic,124,328.76,Lieutenant Vijayant Thapar Marg | Lieutenant Vijayant Thapar Marg,Film City Road | Film City Road,None
+2026-12-19 23:55:19,Location 2,28.5847,77.2917,Origin Location Name,FRC4,40,40,1.0,470,470,0,1,False,169,0,None,None,None,0,0.0,None,None,None
