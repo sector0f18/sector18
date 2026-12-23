@@ -1263,3 +1263,5 @@ Timestamp,Location,Latitude,Longitude,Origin_Reference,Flow_Functional_Road_Clas
 2026-12-23 06:13:45,Location 2,28.5847,77.2917,Origin Location Name,FRC4,40,40,1.0,470,470,0,1,False,169,0,None,None,None,0,0,None,None,None
 2026-12-23 12:21:16,Location 1,28.5672,77.3219,Origin Location Name,FRC3,38,38,1.0,935,935,0,1,False,310,2,Jam | Jam,Moderate | Major,Stationary traffic | Queuing traffic,509,2099.0327,Gautam Buddha Expressway | Maharaja Agrasen Marg,Noida Toll Bridge Road | Maharaja Agrasen Marg,None
 2026-12-23 12:21:16,Location 2,28.5847,77.2917,Origin Location Name,FRC4,40,40,1.0,470,470,0,1,False,169,0,None,None,None,0,0.0,None,None,None
+2026-12-23 20:07:27,Location 1,28.5672,77.3219,Origin Location Name,FRC3,25,38,0.658,1422,935,487,1,False,310,1,Jam,Moderate,Queuing traffic,210,1451.61,Gautam Buddha Expressway,Noida Toll Bridge Road,None
+2026-12-23 20:07:27,Location 2,28.5847,77.2917,Origin Location Name,FRC4,40,40,1.0,470,470,0,1,False,169,0,None,None,None,0,0.0,None,None,None
